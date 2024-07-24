@@ -1,0 +1,1 @@
+Versat is a tool that helps the automatic generation of coarse grain accelerators. Versat acts as a compiler, transforming a high level specification written in a custom language into an accelerator coded in verilog as well as C source files that define the expected interface with the accelerator can be used to configure the accelerator.
